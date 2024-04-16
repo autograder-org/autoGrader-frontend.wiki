@@ -21,8 +21,7 @@ This project aims to create a scalable and reliable grading system utilizing adv
 
 ### Overview
 
-Develop an automated tool to generate grading rubrics, which will standardize grading criteria across different types of assignments and ensure consistency in grading.
-
+Develop an automated tool to generate grading rubrics, which will standardize grading criteria across different types of assignments and ensure consistency in grading. Check out this [Sample ChatGPT Conversation](https://chat.openai.com/share/ac3d3706-2be4-4fd3-bdec-83aa83fc6e4f) for an idea.
 
 ### Technical Specifications
 
