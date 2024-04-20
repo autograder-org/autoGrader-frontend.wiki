@@ -23,6 +23,8 @@ This project aims to create a scalable and reliable grading system utilizing adv
 
 Develop an automated tool to generate grading rubrics, which will standardize grading criteria across different types of assignments and ensure consistency in grading. Check out this [Sample ChatGPT Conversation](https://chat.openai.com/share/ac3d3706-2be4-4fd3-bdec-83aa83fc6e4f) for an idea and think about ways in which this can be made better. 
 
+Read about the [Rubric Generation Philosophy](https://github.com/parthasarathydNU/autoGrader/wiki/Rubric-Generator-Philosophy)
+
 This could be in terms of generating better rubrics, standardizing the process for multiple types of such assignments. Trying our this generation process for different personas and if the outcome is accurate to that persona. Integrating RAG / will having documents about the topic help generating better rubrics. Basically the driving question must be how can I make this into a useful tool.  
 
 ### Technical Specifications
